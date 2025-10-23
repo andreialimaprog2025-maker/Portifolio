@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio - Andreia Lima</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        section {
+            display: flex;
+            height: 100vh;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            list-style: none;
+            justify-content: center;
+            padding: 200px;
+            flex-direction: column;
+            background-color: bisque;
+        }
+
+        .logo {
+            display: flex;
+            text-align: center;
+            margin-top: 20px;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .logo img {
+            display: flex;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .logo h3 {
+            margin: 10px 0 5px 0;
+            padding: 10px 0;
+        }
+
+        .logo p {
+            margin: 10px 0;
+            padding: 0;
+        }  
+        
+       
+        #projetos h3, #experiencias h3, #Habilidades h3, #educacao h3, #Certificacoes h3 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #inicio,#sobre, #projetos, #contato, #educacao, #experiencias, #Certificacoes, #Habilidades {
+            text-align: center;
+            list-style: none;
+        }
+        #projetos ul, #experiencias ul, #Habilidades ul, #educacao ul, #Certificacoes ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #projetos li, #experiencias li, #Habilidades li, #educacao li, #Certificacoes li {
+            margin: 10px 0;
+        }
+
+        #contato {
+            text-align: center;
+            list-style: none;
+    
+        }
+        #contato p {
+            margin: 5px 0;
+        }
+
+        #habilidades {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            list-style: none;
+        }
+        #habilidades li {
+            list-style: none;
+        }
+
+        #habilidades li img:hover {
+            transform: scale(2);
+        }
+
+        footer {
+            text-align: right;
+            padding: 4px 0;
+            background-color: #333;
+            color: #fff;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                 <li><a href="#">HOME</a></li>
+                <li><a href="#sobre">SOBRE </a></li>
+                <li><a href="#projetos">PROJETOS</a></li>
+                <li><a href="#experiencias">EXPERIÊNCIA PROFISSIONAL</a></li>
+                <li><a href="#Habilidades">HABILIDADES</a></li>
+                <li><a href="#educacao">EDUCAÇÃO</a></li>
+                <li><a href="#Certificacoes">CERTIFICAÇÕES</a></li>
+                <li><a href="#contato">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="inicio">
+    <div class="logo">
+        <img src="../Eu.jpeg" alt="Foto de Andreia Lima" width="200px"/>
+         <h3>Andreia Lima </h3>
+         <p> Desenvolvedora front-end para web.</p>
+    </div>
+    </section>
+
+    <section id="sobre">
+        <h3>Sobre Mim</h3>
+        <p>Desenvolvedor Front-end especializado em criar experiências digitais rápidas, escaláveis e com foco em performance.</p>
+       
+    </section>
+
+    <section id="projetos">
+        <h3>Projetos</h3>
+        <ul>
+            <li><strong>Projeto 1:</strong> Página Web para um barbearia.</li>
+            <li><strong>Projeto 2:</strong> Construção de um portifólio.</li>
+            <li><strong>Projeto 3:</strong> Criação de um formulário para Web.</li>
+        </ul>
+    </section>
+
+    <section id="experiencias">
+        <h3>Experiência Profissional</h3>
+        <ul>
+            <li><strong>Estagiária de Desenvolvimento Web</strong> - Empresa ABC ( Presente)</li>
+        </ul>
+    </section>
+
+    <section id="Habilidades">
+        <h3>Habilidades</h3>
+        <ul>
+            <li><img src="https://img.icons8.com/color/48/000000/html-5.png" alt="HTML5" title="HTML5"/></li>
+            <li><img src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS3" title="CSS3"/></li>
+            <li><img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" title="JavaScript"/></li>
+            <li><img src="https://img.icons8.com/color/48/000000/bootstrap.png" alt="Bootstrap" title="Bootstrap"/></li>
+            <li><img src="https://img.icons8.com/color/48/000000/git.png" alt="Git" title="Git e GitHub"/></li>
+        </ul>
+    </section>
+
+    <section id="educacao">
+        <h3>Educação</h3>
+        <ul>
+            <li><strong>Técnico em Informática para Internet</strong> - SENAC (2025 - 2026)</li>
+        </ul>
+    </section>
+
+    <section id="Certificacoes">
+        <h3>Certificações</h3>
+        <ul>
+            <li>Certificação em Desenvolvimento Web - Coursera (2025)</li>
+            <li>Certificação em Design Responsivo - Udemy (2025)</li>
+        </ul>
+    </section>
+
+    <section id="contato">
+        <h3>Contato</h3>
+        <p>andreia.lima.prog2025@gmail.com</p>
+        <p>Telefone: (82) 98811-5983</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Andreia Lima. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
